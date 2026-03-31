@@ -1,4 +1,4 @@
-# ResumeLeaf AI v2
+# CVLeaf AI v2
 
 A Chrome extension plus local Node backend that adds an AI resume assistant to Overleaf.
 
