@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>ResumeLeaf AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>ResumeLeaf AI</h1>
+      <p class="sub">Version 2 settings</p>
+
+      <label for="backendUrl">Backend URL</label>
+      <input id="backendUrl" type="text" placeholder="http://localhost:8787" />
+
+      <label for="defaultTone">Default mode</label>
+      <select id="defaultTone">
+        <option value="shorten">Shorten</option>
+        <option value="strengthen">Strengthen</option>
+        <option value="technical">Technical</option>
+        <option value="latex_safe">LaTeX-safe polish</option>
+      </select>
+
+      <button id="saveBtn">Save</button>
+      <p id="status"></p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

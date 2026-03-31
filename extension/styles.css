@@ -1,0 +1,163 @@
+#resumeleaf-root {
+  all: initial;
+}
+
+#resumeleaf-fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2147483647;
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #10b981);
+  color: #052e16;
+  font: 700 14px/1 Arial, sans-serif;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+  cursor: pointer;
+}
+
+#resumeleaf-panel {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  width: 410px;
+  max-height: calc(100vh - 36px);
+  overflow: auto;
+  z-index: 2147483647;
+  background: #0f172a;
+  color: #e2e8f0;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.35);
+  font-family: Arial, sans-serif;
+  display: none;
+}
+
+#resumeleaf-panel.open {
+  display: block;
+}
+
+.resumeleaf-header {
+  padding: 16px 16px 10px;
+  border-bottom: 1px solid #1e293b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.resumeleaf-title {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.resumeleaf-close {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.resumeleaf-section {
+  padding: 14px 16px;
+}
+
+.resumeleaf-label {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.resumeleaf-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.resumeleaf-input,
+.resumeleaf-select,
+.resumeleaf-textarea,
+.resumeleaf-output {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 14px;
+  border: 1px solid #334155;
+  background: #111827;
+  color: #f8fafc;
+  padding: 12px;
+  font: 14px/1.45 Arial, sans-serif;
+}
+
+.resumeleaf-textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.resumeleaf-output {
+  min-height: 150px;
+  white-space: pre-wrap;
+}
+
+.resumeleaf-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.resumeleaf-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: 700 13px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.resumeleaf-btn.primary {
+  background: #22c55e;
+  color: #052e16;
+}
+
+.resumeleaf-btn.secondary {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.resumeleaf-btn.ghost {
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+}
+
+.resumeleaf-status {
+  font-size: 12px;
+  color: #93c5fd;
+  min-height: 16px;
+  margin-top: 8px;
+}
+
+.resumeleaf-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.resumeleaf-chip {
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #1e293b;
+  color: #cbd5e1;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #334155;
+}
+
+.resumeleaf-tip {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-top: 8px;
+}

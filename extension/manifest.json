@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "ResumeLeaf AI",
+  "version": "2.0.0",
+  "description": "AI assistant for editing LaTeX resumes inside Overleaf.",
+  "permissions": ["storage", "activeTab", "scripting", "clipboardWrite"],
+  "host_permissions": [
+    "https://www.overleaf.com/*",
+    "http://localhost:8787/*"
+  ],
+  "action": {
+    "default_title": "ResumeLeaf AI",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.overleaf.com/project/*", "https://www.overleaf.com/docs/*", "https://www.overleaf.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
